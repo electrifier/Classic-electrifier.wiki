@@ -1,0 +1,33 @@
+# Welcome to the electrifier wiki!
+
+Anyone has to make a start, so I will do with just a collection of links that may become handy.  
+>_Last Update: 15.08.2017_
+
+## Friends @ GitHub
+* [DockPanel Suite](https://github.com/dockpanelsuite)
+
+## Miscellaneous Acknowledgement
+
+* [Bernhard Elbl: Windows Ribbon For Winforms In Visual Studio 2013](https://bernhardelbl.wordpress.com/2013/11/26/windows-ribbon-for-winforms-in-visual-studio-2013/)
+
+## Visual Studio How Tos
+* [MSDN - How to: Reset Your Settings](https://msdn.microsoft.com/en-us/library/ms247075(v=vs.90).aspx)
+* [Remove Unused/Dead Code Using Visual Studio](http://www.c-sharpcorner.com/UploadFile/biswapinky/remove-unused-codedead-code-using-visual-studio/)
+
+## C# In General
+* [StackOverflow.com - #if DEBUG vs. Conditional(“DEBUG”)](https://stackoverflow.com/questions/3788605/if-debug-vs-conditionaldebug)
+* [StackOverflow.com - Why does my application crash in release mode but not in debug mode?](https://stackoverflow.com/questions/12124633/why-does-my-application-crash-in-release-mode-but-not-in-debug-mode)
+
+## Windows API Development
+
+### Microsoft Developer Network
+* [Windows 7 Features and Windows Forms](https://msdn.microsoft.com/de-de/library/ff356173(v=vs.110).aspx)
+* [Shell SDK Samples](https://msdn.microsoft.com/en-us/library/windows/desktop/dd940376(v=vs.85).aspx)
+* [Explorer Browser Search Sample](https://msdn.microsoft.com/en-us/library/windows/desktop/dd940358(v=vs.85).aspx)
+* [Explorer Browser Custom Contents Sample](https://msdn.microsoft.com/en-us/library/windows/desktop/dd940357(v=vs.85).aspx)
+* [ICommDlgBrowser interface](https://msdn.microsoft.com/en-us/library/windows/desktop/bb776141(v=vs.85).aspx)
+* [IShellFolderViewCB interface](https://msdn.microsoft.com/en-us/library/windows/desktop/bb774967(v=vs.85).aspx)
+
+### Undocumented Windows API-stuff
+* [WineHQ: ShlObj.h - SHCreateShellFolderViewEx callback messages](https://source.winehq.org/source/include/shlobj.h#0842)
+* [Google Drive Shell Extension: ShellFolderViewCBHandler.cpp - SHCreateShellFolderViewEx callback messages](https://github.com/google/google-drive-shell-extension/blob/master/DriveFusion/ShellFolderViewCBHandler.cpp)
