@@ -1,14 +1,19 @@
 # Welcome to the electrifier wiki!
 
 Anyone has to make a start, so I will do with just a collection of links that may become handy.  
->_Last Update: 15.08.2017_
+>_Last Update: 18.08.2017_
 
 ## Friends @ GitHub
 * [DockPanel Suite](https://github.com/dockpanelsuite)
 
 ## Miscellaneous Acknowledgement
-
 * [Bernhard Elbl: Windows Ribbon For Winforms In Visual Studio 2013](https://bernhardelbl.wordpress.com/2013/11/26/windows-ribbon-for-winforms-in-visual-studio-2013/)
+
+## Release Management
+* [GitHub: Release Your Software](https://github.com/blog/1547-release-your-software)
+* [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
+* [Semantic Versioning](http://semver.org/spec/v2.0.0.html)
+* [WiX: A Developer's Guide to Windows Installer XML : Create a Hassle-free Installer for Your Windows Software Using WiX](https://books.google.de/books?id=IxD182o_jQMC&printsec=frontcover&hl=de#v=onepage&q&f=false)
 
 ## Visual Studio How Tos
 * [MSDN - How to: Reset Your Settings](https://msdn.microsoft.com/en-us/library/ms247075(v=vs.90).aspx)
