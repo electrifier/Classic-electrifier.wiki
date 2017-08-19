@@ -1,7 +1,7 @@
 # Welcome to the electrifier wiki!
 
 Anyone has to make a start, so I will do with just a collection of links that may become handy.  
->_Last Update: 18.08.2017_
+>_Last Update: 19.08.2017_
 
 ## Friends @ GitHub
 * [DockPanel Suite](https://github.com/dockpanelsuite)
@@ -32,6 +32,7 @@ Anyone has to make a start, so I will do with just a collection of links that ma
 * [Explorer Browser Custom Contents Sample](https://msdn.microsoft.com/en-us/library/windows/desktop/dd940357(v=vs.85).aspx)
 * [ICommDlgBrowser interface](https://msdn.microsoft.com/en-us/library/windows/desktop/bb776141(v=vs.85).aspx)
 * [IShellFolderViewCB interface](https://msdn.microsoft.com/en-us/library/windows/desktop/bb774967(v=vs.85).aspx)
+* [Windows Ribbon Framework](https://msdn.microsoft.com/en-us/library/windows/desktop/dd371191(v=vs.85).aspx)
 
 ### Undocumented Windows API-stuff
 * [WineHQ: ShlObj.h - SHCreateShellFolderViewEx callback messages](https://source.winehq.org/source/include/shlobj.h#0842)
