@@ -20,6 +20,7 @@ Anyone has to make a start, so I will do with just a collection of links that ma
 * [Remove Unused/Dead Code Using Visual Studio](http://www.c-sharpcorner.com/UploadFile/biswapinky/remove-unused-codedead-code-using-visual-studio/)
 
 ## C# In General
+* [Compiling Apps with .NET Native](https://docs.microsoft.com/en-us/dotnet/framework/net-native/index)
 * [StackOverflow.com - #if DEBUG vs. Conditional(“DEBUG”)](https://stackoverflow.com/questions/3788605/if-debug-vs-conditionaldebug)
 * [StackOverflow.com - Why does my application crash in release mode but not in debug mode?](https://stackoverflow.com/questions/12124633/why-does-my-application-crash-in-release-mode-but-not-in-debug-mode)
 
