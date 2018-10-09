@@ -1,7 +1,7 @@
 # Welcome to the electrifier wiki!
 
 Anyone has to make a start, so I will do with just a collection of links that may become handy.  
->_Last Update: 19.08.2017_
+>_Last Update: 09.10.2017_
 
 ## Friends @ GitHub
 * [DockPanel Suite](https://github.com/dockpanelsuite)
@@ -23,6 +23,9 @@ Anyone has to make a start, so I will do with just a collection of links that ma
 * [Compiling Apps with .NET Native](https://docs.microsoft.com/en-us/dotnet/framework/net-native/index)
 * [StackOverflow.com - #if DEBUG vs. Conditional(“DEBUG”)](https://stackoverflow.com/questions/3788605/if-debug-vs-conditionaldebug)
 * [StackOverflow.com - Why does my application crash in release mode but not in debug mode?](https://stackoverflow.com/questions/12124633/why-does-my-application-crash-in-release-mode-but-not-in-debug-mode)
+* [Application Settings Overview](https://docs.microsoft.com/en-us/dotnet/framework/winforms/advanced/application-settings-overview)
+* [MSDN: Developer code samples - Search](https://code.msdn.microsoft.com/)
+* [Duncan Mackenzie - Articles (incl. "Advanced Basics: Creating A Breadcrumb Control")](http://www.duncanmackenzie.net/articles/)
 
 ## Windows API Development
 
@@ -33,7 +36,11 @@ Anyone has to make a start, so I will do with just a collection of links that ma
 * [Explorer Browser Custom Contents Sample](https://msdn.microsoft.com/en-us/library/windows/desktop/dd940357(v=vs.85).aspx)
 * [ICommDlgBrowser interface](https://msdn.microsoft.com/en-us/library/windows/desktop/bb776141(v=vs.85).aspx)
 * [IShellFolderViewCB interface](https://msdn.microsoft.com/en-us/library/windows/desktop/bb774967(v=vs.85).aspx)
+* [IFileOperation interface](https://docs.microsoft.com/en-us/windows/desktop/api/shobjidl_core/nn-shobjidl_core-ifileoperation)
 * [Windows Ribbon Framework](https://msdn.microsoft.com/en-us/library/windows/desktop/dd371191(v=vs.85).aspx)
+* [Windows Ribbon Framework Reference](https://docs.microsoft.com/en-us/windows/desktop/windowsribbon/windowsribbon-reference-entry)
+* [Windows Ribbon Framework Samples](https://docs.microsoft.com/en-us/windows/desktop/windowsribbon/windowsribbon-samples-entry)
+* [Reconfiguring the Ribbon with Application Modes](https://docs.microsoft.com/en-us/windows/desktop/windowsribbon/ribbon-applicationmodes)
 
 ### Undocumented Windows API-stuff
 * [WineHQ: ShlObj.h - SHCreateShellFolderViewEx callback messages](https://source.winehq.org/source/include/shlobj.h#0842)
