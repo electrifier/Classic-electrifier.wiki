@@ -1,4 +1,4 @@
-# Welcome to the electrifier wiki!
+# electrifier Development Wiki
 
 Anyone has to make a start, so I will do with just a collection of links that may become handy.  
 >_Last Update: 31.10.2018_
@@ -56,4 +56,4 @@ Sadly, trying to install Windows 7 SDK on Windows 10-Machines won't work cause o
 * Extract the contents of the ISO-File to a folder (or burn to CD)
 * Directly execute `Setup\WinSDKSamples\WinSDKSamples_x86.msi`
 
-Done. If everything worked fine you can find the samples in folder `C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1\Samples`.
+Done. If everything worked fine you can find the samples in folder `C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1\Samples`. Another option is to browse them on [github.com/Microsoft/Windows-classic-samples](https://github.com/Microsoft/Windows-classic-samples)
