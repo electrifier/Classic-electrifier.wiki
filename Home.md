@@ -1,7 +1,7 @@
 # Welcome to the electrifier wiki!
 
 Anyone has to make a start, so I will do with just a collection of links that may become handy.  
->_Last Update: 09.10.2017_
+>_Last Update: 31.10.2018_
 
 ## Friends @ GitHub
 * [DockPanel Suite](https://github.com/dockpanelsuite)
@@ -45,3 +45,15 @@ Anyone has to make a start, so I will do with just a collection of links that ma
 ### Undocumented Windows API-stuff
 * [WineHQ: ShlObj.h - SHCreateShellFolderViewEx callback messages](https://source.winehq.org/source/include/shlobj.h#0842)
 * [Google Drive Shell Extension: ShellFolderViewCBHandler.cpp - SHCreateShellFolderViewEx callback messages](https://github.com/google/google-drive-shell-extension/blob/master/DriveFusion/ShellFolderViewCBHandler.cpp)
+
+# Getting Windows 7 SDK Samples
+
+Many people, including me, upgraded to Windows 10. The Windows 10 SDK, however, does not contain all those nice native UI SDK-Samples from Windows 7 SDK (...or I just didn't find them). Since many native Windows SDK-Documents still refer to those Samples, getting them onto your machine would become handy.
+
+Sadly, trying to install Windows 7 SDK on Windows 10-Machines won't work cause of .NET-framework version conflicts. But you can still install those samples standalone by following these steps:
+
+* Download [Microsoft Windows SDK for Windows 7 and .NET Framework 4 (ISO)](https://www.microsoft.com/en-us/Download/confirmation.aspx?id=8442) from Microsoft
+* Extract the contents of the ISO-File to a folder (or burn to CD)
+* Directly execute `Setup\WinSDKSamples\WinSDKSamples_x86.msi`
+
+Done. If everything worked fine you can find the samples in folder `C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1\Samples`.
