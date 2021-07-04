@@ -4,7 +4,7 @@ Anyone has to make a start, so I will do with just a collection of links that ma
 >_Last Update: 31.10.2018_
 
 ## Friends @ GitHub
-* [DockPanel Suite](https://github.com/dockpanelsuite)
+* [WindowsRibbon](https://github.com/harborsiem/WindowsRibbon)
 
 ## Miscellaneous Acknowledgement
 * [Bernhard Elbl: Windows Ribbon For Winforms In Visual Studio 2013](https://bernhardelbl.wordpress.com/2013/11/26/windows-ribbon-for-winforms-in-visual-studio-2013/)
