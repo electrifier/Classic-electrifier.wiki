@@ -2,7 +2,7 @@
  
 >_Geändert am: 7/4/21_
 
-## Friends @ GitHub
+## Freunde @ GitHub
 * [WindowsRibbon](https://github.com/harborsiem/WindowsRibbon)
 
 ## Miscellaneous Acknowledgement
