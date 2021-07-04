@@ -1,7 +1,6 @@
 # electrifier Development Wiki
-
-Anyone has to make a start, so I will do with just a collection of links that may become handy.  
->_Last Update: 31.10.2018_
+ 
+>_Geändert am: 7/4/21_
 
 ## Friends @ GitHub
 * [WindowsRibbon](https://github.com/harborsiem/WindowsRibbon)
